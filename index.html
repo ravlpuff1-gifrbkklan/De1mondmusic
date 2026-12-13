@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d0e">
+  <meta name="description" content="De1mondMusic — музыка после полуночи. Слушай релизы и оставайся до рассвета.">
+  <title>De1mondMusic — после полуночи</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="De1mondMusic — наверх">DE1MOND<span>·</span></a>
+    <nav><a href="#music">Музыка</a><a href="#about">О проекте</a></nav>
+    <a class="listen-link" href="https://t.me/de1mondmusic" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> независимый звук / 2026</p>
+        <h1>Музыка<br>после <em>полуночи.</em></h1>
+        <p class="intro">Для тех, кто не спит, когда город гасит свет.</p>
+        <a class="primary-button" href="#music">Слушать релизы <span>↓</span></a>
+        <div class="hero-note"><span class="note-line"></span><span>нажми play<br>и останься</span></div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-frame"><img src="assets/cover.jpg" alt="Ночная готическая обложка De1mondMusic"></div>
+        <span class="frame-label label-top">D1 / AFTER DARK</span>
+        <span class="frame-label label-bottom">NO. 001 — 004</span>
+        <span class="orbit-mark" aria-hidden="true">✳</span>
+      </div>
+      <div class="vertical-word">DARKNESS SOUNDS DIFFERENT</div>
+      <div class="hero-index">01 <span>—</span> 04</div>
+    </section>
+
+    <section class="music-section" id="music">
+      <div class="section-heading">
+        <div><p class="eyebrow">архив ночных состояний</p><h2>Слушай <em>в темноте.</em></h2></div>
+        <p class="section-caption">Четыре трека.<br>Каждый — отдельная ночь.</p>
+      </div>
+      <div class="player-card">
+        <div class="now-playing">
+          <div class="mini-cover"><img src="assets/cover.jpg" alt=""></div>
+          <div><span class="micro-label">СЕЙЧАС ИГРАЕТ</span><strong id="current-title">Выбери свой трек</strong><span class="track-sub">DE1MOND MUSIC</span></div>
+        </div>
+        <div class="controls">
+          <button class="icon-button" id="prev" aria-label="Предыдущий трек">⏮</button>
+          <button class="play-button" id="play" aria-label="Воспроизвести"><span id="play-icon">▶</span></button>
+          <button class="icon-button" id="next" aria-label="Следующий трек">⏭</button>
+        </div>
+        <div class="timeline"><span id="elapsed">0:00</span><input id="seek" type="range" min="0" max="100" value="0" aria-label="Позиция трека"><span id="duration">0:00</span></div>
+        <audio id="audio" preload="metadata"></audio>
+      </div>
+      <div class="tracklist" id="tracklist">
+        <button class="track active" data-src="assets/vo-tmu.mp3" data-title="Во тьму"><span class="track-num">01</span><span class="track-title">Во тьму</span><span class="track-type">SINGLE</span><span class="track-play">↗</span></button>
+        <button class="track" data-src="assets/esche-v-dzhoint.mp3" data-title="Еще в джоинт"><span class="track-num">02</span><span class="track-title">Еще в джоинт</span><span class="track-type">SINGLE</span><span class="track-play">↗</span></button>
+        <button class="track" data-src="assets/son-2.mp3" data-title="Сон 2"><span class="track-num">03</span><span class="track-title">Сон 2</span><span class="track-type">SINGLE</span><span class="track-play">↗</span></button>
+        <button class="track" data-src="assets/ne-vernus.mp3" data-title="Не вернусь"><span class="track-num">04</span><span class="track-title">Не вернусь</span><span class="track-type">SINGLE</span><span class="track-play">↗</span></button>
+      </div>
+      <p class="listen-hint">Нажми на название, чтобы включить трек</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-stamp">D<br><span>1</span></div>
+      <div><p class="eyebrow">De1mondMusic / вне времени</p><h2>Не для фона.<br>Для <em>чувства.</em></h2></div>
+      <div class="about-side"><p class="about-text">Здесь собраны песни для тихих дорог, пустых улиц и мыслей, которые приходят слишком поздно. Надень наушники. Остальное подождёт.</p><a class="telegram-button" href="https://t.me/de1mondmusic" target="_blank" rel="noopener noreferrer">Зайти в Telegram <span>↗</span></a></div>
+    </section>
+  </main>
+  <footer><a class="wordmark" href="#home">DE1MOND<span>·</span></a><a class="footer-telegram" href="https://t.me/de1mondmusic" target="_blank" rel="noopener noreferrer">TELEGRAM ↗</a><span>СОЗДАНО ПОСЛЕ ЗАКАТА</span><a href="#home">НАВЕРХ ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
